@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+     box-sizing: border-box;
+}
+
+body {
+    font-family: "Hanken Grotesk", sans-serif;
+    font-size: 18px;
+    background-color: hsl(221, 100%, 96%);
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+}
+
+
+#card {
+  display: flex;
+  max-width: 350px;
+    margin: 0 auto;
+}
+
+.bluecard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 55%;
+    border-radius: 15px;
+    background: linear-gradient(
+        to bottom,
+        hsl(252, 100%, 67%),
+        hsl(241, 81%, 54%)
+    );
+}
+
+.bluecard h5 {
+    font-weight: 200;
+    color: hsl(241, 100%, 89%);
+    margin-top: 15px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.circle ul a {
+    display: flex;
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+    padding-top: 25px;
+}
+
+.circle ul {
+    list-style: none;
+    font-size: 10px;
+    font-weight: 300;
+    color: hsl(224, 30%, 27%);
+    text-align: center;
+}
+
+.circle a {
+    font-weight: 700;
+    font-size: 30px;
+    color: hsl(0, 0%, 100%); 
+}
+
+.circle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 120px;
+    border-radius: 50%;  
+    height: 120px;
+    background: linear-gradient(
+        to bottom,
+        hsla(256, 72%, 46%,1),
+        hsla(241, 72%, 46%, 1)
+    );
+}
+
+.score {
+    font-size: 40px;
+    font-weight: 600;
+    color: white;
+    margin-top: 25px;  
+}
+
+.circle p {
+    color: hsl(241, 100%, 89%);
+    font-size: 10px;
+}
+
+.bluecard h1 {
+    color: hsl(0, 0%, 100%);
+    font-size: 17px;
+    font-weight: 200;
+    margin: 10px 0;
+}
+
+.bluecard p {
+    color: hsl(241, 100%, 89%);
+    font-size: 12px;
+    text-align: center;
+    margin: 0 10px;
+    padding-bottom: 30px;   
+}
+
+.whitecard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 55%;
+    gap: 10px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 15px;
+}
+
+.witecard {
+    display: block;
+    justify-content: center;
+    text-align: center;
+    
+    
+}
+
+.whitecard h3 {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.whitecard ul {
+    list-style: none;
+}
+
+.reaction {
+  background-color: hsl(0, 60%, 97%);
+  color: hsl(0, 100%, 67%);
+  font-size: 12px;
+  padding: 8px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  
+}
+
+.reaction img {
+    width: 8%;
+}
+
+.whitecard span {
+    color: hsl(224, 30%, 27%);
+}
+
+.whitecard .span2 {
+    margin-left: 17px;
+    
+}
+
+.whitecard .span1 {
+   margin-left: 15px;
+}
+
+.whitecard .span3 {
+    margin-left: 25px;
+}
+
+.whitecard .span4 {
+     margin-left: 26px;
+}
+
+.memory {
+    background-color: hsl(39, 100%, 97%);
+    color: hsl(39, 100%, 56%);
+    font-size: 12px;
+    padding: 8px;
+    border-radius: 10px;
+    margin-bottom: 8px; 
+    
+}
+
+.memory img {
+   width: 8%;
+}
+  
+.verbal {
+    background-color: hsl(165, 80%, 98%);
+    color: hsl(166, 100%, 37%);
+    font-size: 12px;
+    padding: 8px;
+    border-radius: 10px; 
+    margin-bottom: 8px; 
+}
+
+
+.verbal img {
+   width: 8%;
+}
+
+
+.visual {
+    background-color: hsl(221, 100%, 96%);
+    color: hsl(224, 30%, 27%);
+    font-size: 12px;
+    padding: 8px;
+    border-radius: 10px; 
+    margin-bottom: 8px;
+    
+}
+
+.visual img {
+   width: 8%;
+}
+
+.witecard a {
+    background-color: hsl(224, 30%, 27%);
+    text-decoration: none;
+    color: hsl(0, 0%, 100%);
+    display: block;
+    text-align: center;
+    padding: 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    margin-top: 20px;
+
+}
+
+.header {
+    display: flex;
+    color: hsl(224, 30%, 27%);;
+    align-self: first baseline;
+    margin-left: 20px;
+    
+}
+
+
+
